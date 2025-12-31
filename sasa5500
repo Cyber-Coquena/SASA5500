@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil de Cyber_Coquena</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f5;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        h1, h2 {
+            color: #222;
+        }
+        p, a {
+            color: #444;
+            text-decoration: none;
+        }
+        .links a {
+            display: block;
+            margin: 8px 0;
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Perfil de Cyber_Coquena</h1>
+
+    <h2>Sobre mí</h2>
+    <p>
+        Soy un estudiante de secundaria de Argentina, amante de los videojuegos y con ganas de mejorar
+        cada día en dibujo, tanto manual como digital. Me gusta jugar a títulos que no requieren
+        una súper PC, y suelo compartir mis experiencias de juego en redes sociales y plataformas como Steam.
+    </p>
+
+    <h2>Redes y Perfiles</h2>
+    <div class="links">
+        <a href="https://steamcommunity.com/profiles/76561199576087673/" target="_blank">
+            Mi perfil de Steam: Cyber_Coquena
+        </a>
+        <p>En Steam podés ver mi actividad, juegos y progreso en distintos títulos. :contentReference[oaicite:1]{index=1}</p>
+
+        <a href="https://x.com/ElCoquena14" target="_blank">
+            Mi cuenta de X (antes Twitter): @ElCoquena14
+        </a>
+        <p>
+            Esta es la cuenta que uso en X, donde comparto pensamientos, memes o cosas personales.
+            Revisa que el perfil esté activo y público si no se carga bien.
+        </p>
+    </div>
+
+    <h2>Intereses</h2>
+    <p>
+        Me apasionan los videojuegos de PC con requisitos bajos, conectar con gente que tenga intereses similares,
+        y mejorar mis habilidades en dibujo tradicional y digital.
+    </p>
+
+    <h2>Objetivos</h2>
+    <p>
+        Mi objetivo principal es seguir mejorando en dibujo paso a paso, aprender técnicas nuevas
+        y compartir mis progresos en redes o portfolios online.
+    </p>
+</div>
+</body>
+</html>
